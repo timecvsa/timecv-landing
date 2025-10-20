@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>تايـم سـيفـي</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- TikTok Pixel Code Start -->
+    <script>
+    !function (w, d, t) {
+      w.TiktokAnalyticsObject=t;var ttq=w[t]=w[t]||[];ttq.methods=["page","track","identify","instances","debug","on","off","once","ready","alias","group","enableCookie","disableCookie","holdConsent","revokeConsent","grantConsent"],ttq.setAndDefer=function(t,e){t[e]=function(){t.push([e].concat(Array.prototype.slice.call(arguments,0)))}};for(var i=0;i<ttq.methods.length;i++)ttq.setAndDefer(ttq,ttq.methods[i]);ttq.instance=function(t){for(
+    var e=ttq._i[t]||[],n=0;n<ttq.methods.length;n++)ttq.setAndDefer(e,ttq.methods[n]);return e},ttq.load=function(e,n){var r="https://analytics.tiktok.com/i18n/pixel/events.js",o=n&&n.partner;ttq._i=ttq._i||{},ttq._i[e]=[],ttq._i[e]._u=r,ttq._t=ttq._t||{},ttq._t[e]=+new Date,ttq._o=ttq._o||{},ttq._o[e]=n||{};n=document.createElement("script")
+    ;n.type="text/javascript",n.async=!0,n.src=r+"?sdkid="+e+"&lib="+t;e=document.getElementsByTagName("script")[0];e.parentNode.insertBefore(n,e)};
+
+
+      ttq.load('D3R4JM3C77U8M912SRL0');
+      ttq.page();
+    }(window, document, 'ttq');
+    </script>
+    <!-- TikTok Pixel Code End -->
+    
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background: linear-gradient(135deg, #1a2a6c 0%, #b21f1f 50%, #fdbb2d 100%);
+            color: #fff;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            padding: 20px;
+            text-align: center;
+        }
+        
+        .container {
+            max-width: 500px;
+            width: 100%;
+        }
+        
+        .profile {
+            margin: 30px 0;
+            padding: 20px;
+        }
+        
+        .profile-img {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 255, 255, 0.5);
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+            margin-bottom: 20px;
+        }
+        
+        .profile-name {
+            font-size: 32px;
+            margin-bottom: 15px;
+            font-weight: 700;
+            text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.3);
+        }
+        
+        .profile-bio {
+            font-size: 16px;
+            opacity: 0.9;
+            max-width: 90%;
+            margin: 0 auto;
+            line-height: 1.6;
+            background: rgba(0, 0, 0, 0.2);
+            padding: 15px;
+            border-radius: 10px;
+            border-right: 3px solid #fdbb2d;
+        }
+        
+        .links {
+            width: 100%;
+            margin-top: 20px;
+        }
+        
+        .link-item {
+            background-color: rgba(255, 255, 255, 0.15);
+            backdrop-filter: blur(10px);
+            border-radius: 15px;
+            margin-bottom: 18px;
+            padding: 18px;
+            transition: all 0.3s ease;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+        
+        .link-item:hover {
+            background-color: rgba(255, 255, 255, 0.25);
+            transform: translateY(-5px);
+            box-shadow: 0 8px 15px rgba(0, 0, 0, 0.2);
+        }
+        
+        .link-item a {
+            color: white;
+            text-decoration: none;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            font-weight: 500;
+            padding: 5px;
+        }
+        
+        .link-icon {
+            margin-left: 12px;
+            font-size: 24px;
+        }
+        
+        .whatsapp {
+            color: #25D366;
+        }
+        
+        .tiktok {
+            color: #000000;
+        }
+        
+        .footer {
+            margin-top: 40px;
+            font-size: 14px;
+            opacity: 0.7;
+            padding: 15px;
+        }
+        
+        @media (max-width: 480px) {
+            .profile-img {
+                width: 130px;
+                height: 130px;
+            }
+            
+            .profile-name {
+                font-size: 28px;
+            }
+            
+            .profile-bio {
+                font-size: 15px;
+            }
+            
+            .link-item a {
+                font-size: 16px;
+            }
+        }
+        
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+        
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+        
+        .highlight {
+            color: #fdbb2d;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="profile">
+            <img src="https://drive.google.com/thumbnail?id=1NHqh-ER2lkylsS2Yk7z7m5TdJpfU-G82&sz=w1000" alt="صورة تايـم سـيفـي" class="profile-img">
+            
+            <h1 class="profile-name">تايـم سـيفـي</h1>
+            
+            <p class="profile-bio">سيرة ذاتية احترافية بـ<span class="highlight">30 ريال</span> فقط<br>والدفع بعد الاستلام<br>للطلب من خلال الواتس: <span class="highlight">0541013881</span></p>
+        </div>
+        
+        <div class="links">
+            <div class="link-item pulse">
+                <a href="https://wa.me/966541013881" target="_blank" onclick="trackWhatsAppClick()">
+                    <i class="link-icon fab fa-whatsapp whatsapp"></i>
+                    <span>تواصل معي على واتساب</span>
+                </a>
+            </div>
+            
+            <div class="link-item">
+                <a href="https://www.tiktok.com/@timecv_sa?_t=ZS-90hwPNxuxSD&_r=1" target="_blank" onclick="trackTikTokClick()">
+                    <i class="link-icon fab fa-tiktok tiktok"></i>
+                    <span>تابعني على تيك توك</span>
+                </a>
+            </div>
+        </div>
+        
+        <div class="footer">
+            <p>تايم سيفي</p>
+        </div>
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const links = document.querySelectorAll('.link-item');
+            
+            links.forEach(link => {
+                link.addEventListener('mouseenter', function() {
+                    this.style.transform = 'translateY(-5px) scale(1.02)';
+                });
+                
+                link.addEventListener('mouseleave', function() {
+                    this.style.transform = 'translateY(0) scale(1)';
+                });
+            });
+            
+            // تتبع زيارة الصفحة
+            trackPageView();
+        });
+
+        // تتبع زيارة الصفحة
+        function trackPageView() {
+            if (typeof ttq !== 'undefined') {
+                ttq.track('ViewContent', {
+                    content_id: 'time_cv_landing_page',
+                    content_type: 'product',
+                    content_name: 'سيرة ذاتية احترافية'
+                });
+            }
+        }
+
+        // تتبع نقرة الواتساب
+        function trackWhatsAppClick() {
+            if (typeof ttq !== 'undefined') {
+                ttq.track('Contact', {
+                    content_id: 'whatsapp_contact',
+                    content_type: 'product',
+                    content_name: 'طلب سيرة ذاتية',
+                    value: 30,
+                    currency: 'SAR'
+                });
+                
+                // تأخير الانتقال ليتسنى للتتبع العمل
+                setTimeout(function() {
+                    window.open('https://wa.me/966541013881', '_blank');
+                }, 300);
+                return false;
+            }
+        }
+
+        // تتبع نقرة التيك توك
+        function trackTikTokClick() {
+            if (typeof ttq !== 'undefined') {
+                ttq.track('ViewContent', {
+                    content_id: 'tiktok_profile',
+                    content_type: 'product',
+                    content_name: 'حساب التيك توك'
+                });
+            }
+        }
+    </script>
+</body>
+</html>
